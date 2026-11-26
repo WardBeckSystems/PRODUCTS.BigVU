@@ -1,0 +1,4 @@
+Removed Pin From Net: NetName=VCC Pin=TB1-1
+Removed Pin From Net: NetName=GND Pin=TB1-3
+Added Pin To Net: NetName=GND Pin=TB1-1
+Added Pin To Net: NetName=VCC Pin=TB1-3

@@ -1,0 +1,50 @@
+Change Component Footprint: Designator=C2 Old Footprint=0603 New Footprint=0402
+Change Component Footprint: Designator=C4 Old Footprint=0603 New Footprint=0402
+Change Component Footprint: Designator=C9 Old Footprint=0603 New Footprint=0402
+Change Component Footprint: Designator=C11 Old Footprint=0603 New Footprint=0402
+Change Component Footprint: Designator=C19 Old Footprint=0603 New Footprint=0402
+Change Component Footprint: Designator=C25 Old Footprint=0603 New Footprint=0402
+Change Component Footprint: Designator=C28 Old Footprint=0603 New Footprint=0402
+Change Component Footprint: Designator=C30 Old Footprint=0603 New Footprint=0402
+Change Component Footprint: Designator=C32 Old Footprint=0603 New Footprint=0402
+Change Component Footprint: Designator=C35 Old Footprint=0603 New Footprint=0402
+Change Component Footprint: Designator=C37 Old Footprint=0603 New Footprint=0402
+Change Component Footprint: Designator=C38 Old Footprint=0603 New Footprint=0402
+Change Component Footprint: Designator=C39 Old Footprint=0603 New Footprint=0402
+Change Component Footprint: Designator=C42 Old Footprint=0603 New Footprint=0402
+Change Component Footprint: Designator=C43 Old Footprint=0603 New Footprint=0402
+Change Component Footprint: Designator=C44 Old Footprint=0603 New Footprint=0402
+Change Component Footprint: Designator=C47 Old Footprint=0603 New Footprint=0402
+Change Component Footprint: Designator=C48 Old Footprint=0603 New Footprint=0402
+Change Component Footprint: Designator=C49 Old Footprint=0603 New Footprint=0402
+Change Component Footprint: Designator=C50 Old Footprint=0603 New Footprint=0402
+Change Component Footprint: Designator=C51 Old Footprint=0603 New Footprint=0402
+Change Component Footprint: Designator=C52 Old Footprint=0603 New Footprint=0402
+Change Component Footprint: Designator=C55 Old Footprint=0603 New Footprint=0402
+Change Component Footprint: Designator=C56 Old Footprint=0603 New Footprint=0402
+Change Component Footprint: Designator=C57 Old Footprint=0603 New Footprint=0402
+Change Component Comment : Designator=C51 Old Comment=1U0/16V New Comment=1U/16V
+Change Component Comment : Designator=C47 Old Comment=1U0/16V New Comment=1U/16V
+Change Component Comment : Designator=C42 Old Comment=1U0/16V New Comment=1U/16V
+Change Component Comment : Designator=C57 Old Comment=100N/50V New Comment=100N/16V
+Change Component Comment : Designator=C56 Old Comment=100N/50V New Comment=100N/16V
+Change Component Comment : Designator=C55 Old Comment=100N/50V New Comment=100N/16V
+Change Component Comment : Designator=C52 Old Comment=100N/50V New Comment=100N/16V
+Change Component Comment : Designator=C50 Old Comment=100N/50V New Comment=100N/16V
+Change Component Comment : Designator=C49 Old Comment=100N/50V New Comment=100N/16V
+Change Component Comment : Designator=C48 Old Comment=100N/50V New Comment=100N/16V
+Change Component Comment : Designator=C44 Old Comment=100N/50V New Comment=100N/16V
+Change Component Comment : Designator=C43 Old Comment=100N/50V New Comment=100N/16V
+Change Component Comment : Designator=C39 Old Comment=100N/50V New Comment=100N/16V
+Change Component Comment : Designator=C38 Old Comment=100N/50V New Comment=100N/16V
+Change Component Comment : Designator=C37 Old Comment=100N/50V New Comment=100N/16V
+Change Component Comment : Designator=C35 Old Comment=100N/50V New Comment=100N/16V
+Change Component Comment : Designator=C32 Old Comment=100N/50V New Comment=100N/16V
+Change Component Comment : Designator=C30 Old Comment=100N/50V New Comment=100N/16V
+Change Component Comment : Designator=C28 Old Comment=100N/50V New Comment=100N/16V
+Change Component Comment : Designator=C25 Old Comment=100N/50V New Comment=100N/16V
+Change Component Comment : Designator=C19 Old Comment=100N/50V New Comment=100N/16V
+Change Component Comment : Designator=C11 Old Comment=100N/50V New Comment=100N/16V
+Change Component Comment : Designator=C9 Old Comment=100N/50V New Comment=100N/16V
+Change Component Comment : Designator=C4 Old Comment=100N/50V New Comment=100N/16V
+Change Component Comment : Designator=C2 Old Comment=100N/50V New Comment=100N/16V

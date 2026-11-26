@@ -1,0 +1,4 @@
+Added Component: Designator=FID1(FIDUCIAL-PNL-REF)
+Added Component: Designator=FID2(FIDUCIAL-PNL-REF)
+Added Member To Class: ClassName=MeterPower Member=Component FID1 BD Fiducial 0.050"
+Added Member To Class: ClassName=MeterPower Member=Component FID2 BD Fiducial 0.050"

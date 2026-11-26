@@ -1,0 +1,8 @@
+Removed Pin From Net: NetName=BAL_L_P Pin=TB1-1
+Removed Pin From Net: NetName=BAL_L_N Pin=TB1-2
+Removed Pin From Net: NetName=NetC7_2 Pin=TB3-1
+Removed Pin From Net: NetName=NetC6_2 Pin=TB3-2
+Added Pin To Net: NetName=BAL_L_N Pin=TB1-1
+Added Pin To Net: NetName=BAL_L_P Pin=TB1-2
+Added Pin To Net: NetName=NetC6_2 Pin=TB3-1
+Added Pin To Net: NetName=NetC7_2 Pin=TB3-2

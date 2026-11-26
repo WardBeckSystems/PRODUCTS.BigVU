@@ -1,0 +1,7 @@
+"Designator","Footprint","Mid X","Mid Y","Ref X","Ref Y","Pad X","Pad Y","Layer","Rotation","Comment"
+""
+"TB1","PHEN3VERT","650mil","-138mil","650mil","0mil","650mil","0mil","T","270.00","PHEN3VERT"
+"C2","CPOL-FKG_-_Qubeamp","1230mil","-138mil","1230mil","-138mil","1230mil","-285.638mil","B","180.00","470U/35V"
+"C1","CPOL-FKG_-_Qubeamp","370mil","-138mil","370mil","-138mil","370mil","-285.638mil","B","180.00","470U/35V"
+"H1","H1X3","1525mil","-138mil","1525mil","-38mil","1525mil","-38mil","B","180.00","H1X3"
+

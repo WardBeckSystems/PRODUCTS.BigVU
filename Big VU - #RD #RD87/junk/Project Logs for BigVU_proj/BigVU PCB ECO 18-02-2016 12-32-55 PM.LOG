@@ -1,0 +1,69 @@
+Added Component: Designator=D1(SOD323)
+Added Component: Designator=D2(SOD323)
+Added Component: Designator=D3(SOD323)
+Added Component: Designator=D4(SOD323)
+Added Component: Designator=D5(SOD323)
+Added Component: Designator=D6(SOD323)
+Added Component: Designator=D7(SOD323)
+Added Component: Designator=D8(SOD323)
+Added Component: Designator=D9(SOD323)
+Added Component: Designator=D10(SOD323)
+Added Component: Designator=D11(SOD323)
+Added Component: Designator=D12(SOD323)
+Added Component: Designator=D13(SOD323)
+Added Component: Designator=D14(SOD323)
+Added Component: Designator=D15(SOD323)
+Added Component: Designator=D16(SOD323)
+Added Component: Designator=D17(SOD323)
+Added Pin To Net: NetName=NetC1_1 Pin=D1-A
+Added Pin To Net: NetName=+5V_A Pin=D1-K
+Added Pin To Net: NetName=GND Pin=D2-A
+Added Pin To Net: NetName=NetC1_1 Pin=D2-K
+Added Pin To Net: NetName=NetC8_1 Pin=D3-A
+Added Pin To Net: NetName=+5V_A Pin=D3-K
+Added Pin To Net: NetName=GND Pin=D4-A
+Added Pin To Net: NetName=NetC8_1 Pin=D4-K
+Added Pin To Net: NetName=NetC15_1 Pin=D5-A
+Added Pin To Net: NetName=+5V_A Pin=D5-K
+Added Pin To Net: NetName=NetC16_1 Pin=D6-A
+Added Pin To Net: NetName=+5V_A Pin=D6-K
+Added Pin To Net: NetName=GND Pin=D7-A
+Added Pin To Net: NetName=NetC16_1 Pin=D7-K
+Added Pin To Net: NetName=GND Pin=D8-A
+Added Pin To Net: NetName=NetC15_1 Pin=D8-K
+Added Pin To Net: NetName=NetC20_1 Pin=D9-A
+Added Pin To Net: NetName=+5V_A Pin=D9-K
+Added Pin To Net: NetName=NetC21_1 Pin=D10-A
+Added Pin To Net: NetName=+5V_A Pin=D10-K
+Added Pin To Net: NetName=GND Pin=D11-A
+Added Pin To Net: NetName=NetC21_1 Pin=D11-K
+Added Pin To Net: NetName=GND Pin=D12-A
+Added Pin To Net: NetName=NetC20_1 Pin=D12-K
+Added Pin To Net: NetName=NetD13_A Pin=D13-A
+Added Pin To Net: NetName=NetC26_2 Pin=D13-K
+Added Pin To Net: NetName=NetC27_2 Pin=D14-A
+Added Pin To Net: NetName=NetD13_A Pin=D14-K
+Added Pin To Net: NetName=NetD15_A Pin=D15-A
+Added Pin To Net: NetName=NetC33_2 Pin=D15-K
+Added Pin To Net: NetName=NetC34_2 Pin=D16-A
+Added Pin To Net: NetName=NetD15_A Pin=D16-K
+Added Pin To Net: NetName=NetD17_A Pin=D17-A
+Added Pin To Net: NetName=+5V Pin=D17-K
+Added Member To Class: ClassName=BigVU Member=Component D1 1N4148
+Added Member To Class: ClassName=BigVU Member=Component D2 1N4148
+Added Member To Class: ClassName=BigVU Member=Component D3 1N4148
+Added Member To Class: ClassName=BigVU Member=Component D4 1N4148
+Added Member To Class: ClassName=BigVU Member=Component D5 1N4148
+Added Member To Class: ClassName=BigVU Member=Component D6 1N4148
+Added Member To Class: ClassName=BigVU Member=Component D7 1N4148
+Added Member To Class: ClassName=BigVU Member=Component D8 1N4148
+Added Member To Class: ClassName=BigVU Member=Component D9 1N4148
+Added Member To Class: ClassName=BigVU Member=Component D10 1N4148
+Added Member To Class: ClassName=BigVU Member=Component D11 1N4148
+Added Member To Class: ClassName=BigVU Member=Component D12 1N4148
+Added Member To Class: ClassName=BigVU Member=Component D13 1N4148
+Added Member To Class: ClassName=BigVU Member=Component D14 1N4148
+Added Member To Class: ClassName=BigVU Member=Component D15 1N4148
+Added Member To Class: ClassName=BigVU Member=Component D16 1N4148
+Added Member To Class: ClassName=BigVU Member=Component D17 1N4148
+Added Room: Name=BigVU

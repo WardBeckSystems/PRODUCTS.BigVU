@@ -1,0 +1,5 @@
+Added Component: Designator=C62(0402)
+Added Pin To Net: NetName=NetR51_1 Pin=C62-1
+Added Pin To Net: NetName=GND Pin=C62-2
+Change Net Name : Old Net Name=NetR51_1 New Net Name=NetC62_1
+Added Member To Class: ClassName=BigVU Member=Component C62 100N/16V

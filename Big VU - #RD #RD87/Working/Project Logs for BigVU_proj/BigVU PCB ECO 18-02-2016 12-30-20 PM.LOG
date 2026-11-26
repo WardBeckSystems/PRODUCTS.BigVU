@@ -1,0 +1,4 @@
+Change Component Comment : Designator=FID2 Old Comment=Comment New Comment=BD Fiducial 0.050"
+Change Component Kind : Designator=FID2 Old Kind=Standard New Kind=Standard (No BOM)
+Added Member To Class: ClassName=BigVU Member=Component FID2 BD Fiducial 0.050"
+Added Room: Name=BigVU

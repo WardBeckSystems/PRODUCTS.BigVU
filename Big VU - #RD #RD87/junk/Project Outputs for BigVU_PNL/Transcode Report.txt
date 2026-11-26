@@ -1,0 +1,7 @@
+
+
+   ---- Transcoding 'C:\DOCUME~1\Ali\LOCALS~1\Temp\Project Outputs for BigVU_PNL_importZIP\BigVU_PNL-RoundHoles-NonPlated.TXT' ----   Tue Mar 15 14:40:16 2016
+
+T11  --> T13
+T12  --> T14
+-----------------------------------------------------------------

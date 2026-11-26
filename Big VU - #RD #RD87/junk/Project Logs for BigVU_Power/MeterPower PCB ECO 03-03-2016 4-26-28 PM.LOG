@@ -1,0 +1,22 @@
+Added Component: Designator=C1(CPOL-FKG - Qubeamp)
+Added Component: Designator=C2(CPOL-FKG - Qubeamp)
+Added Component: Designator=MH1(MH125P)
+Added Component: Designator=MH2(MH125DIA)
+Added Component: Designator=P1(PAN356)
+Added Component: Designator=TB1(PHEN3VERT)
+Added Pin To Net: NetName=GND Pin=C1-2
+Added Pin To Net: NetName=GND Pin=C2-2
+Added Pin To Net: NetName=GND Pin=MH1-1
+Added Pin To Net: NetName=GND Pin=P1-3
+Added Pin To Net: NetName=GND Pin=TB1-3
+Added Net: Name=GND
+Added Pin To Net: NetName=NetP1_2 Pin=P1-2
+Added Pin To Net: NetName=NetP1_2 Pin=TB1-2
+Added Net: Name=NetP1_2
+Added Pin To Net: NetName=VCC Pin=C1-1
+Added Pin To Net: NetName=VCC Pin=C2-1
+Added Pin To Net: NetName=VCC Pin=P1-1
+Added Pin To Net: NetName=VCC Pin=TB1-1
+Added Net: Name=VCC
+Added Class: Name=MeterPower
+Added Class: Name=MeterPower_Nets

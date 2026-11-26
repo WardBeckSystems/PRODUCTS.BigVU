@@ -1,0 +1,35 @@
+Output: Gerber Files
+Type  : Gerber
+From  : PCB Document [BigVU_PNL.PcbDoc]
+   Generated File[BigVU_PNL.GTL]
+   Generated File[BigVU_PNL.GBL]
+   Generated File[BigVU_PNL.GTO]
+   Generated File[BigVU_PNL.GBO]
+   Generated File[BigVU_PNL.GTP]
+   Generated File[BigVU_PNL.GBP]
+   Generated File[BigVU_PNL.GTS]
+   Generated File[BigVU_PNL.GBS]
+   Generated File[BigVU_PNL.GKO]
+   Generated File[BigVU_PNL.GPT]
+   Generated File[BigVU_PNL.GPB]
+   Generated File[BigVU_PNL.GD1]
+   Generated File[BigVU_PNL.GG1]
+   Generated File[BigVU_PNL.RUL]
+   Generated File[BigVU_PNL.EXTREP]
+   Generated File[BigVU_PNL.REP]
+
+Output: NC Drill Files
+Type  : NC Drill
+From  : PCB Document [BigVU_PNL.PcbDoc]
+   Generated File[BigVU_PNL-RoundHoles-Plated.TXT]
+   Generated File[BigVU_PNL-RoundHoles-NonPlated.TXT]
+   Generated File[BigVU_PNL-SlotHoles-Plated.TXT]
+   Generated File[BigVU_PNL.DRL]
+   Generated File[BigVU_PNL.LDP]
+   Generated File[BigVU_PNL.DRR]
+
+
+Files Generated   : 22
+Documents Printed : 0
+
+Finished Output Generation At 9:20:39 AM On 09/03/2016

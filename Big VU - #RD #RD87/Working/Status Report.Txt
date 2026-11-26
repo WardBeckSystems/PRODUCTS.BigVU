@@ -1,0 +1,11 @@
+Output: Generates pick and place files
+Type  : Pick Place
+From  : Project [Free Documents]
+   Generated File[Pick Place for MeterPower.txt]
+   Generated File[Pick Place for MeterPower.csv]
+
+
+Files Generated   : 2
+Documents Printed : 0
+
+Finished Output Generation At 2:08:38 PM On 24/03/2016

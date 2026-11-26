@@ -1,0 +1,66 @@
+Removed Pin From Net: NetName=NetC1_1 Pin=C1-1
+Removed Pin From Net: NetName=NetC1_2 Pin=C1-2
+Removed Pin From Net: NetName=NetC2_1 Pin=C2-1
+Removed Pin From Net: NetName=NetC4_2 Pin=C7-1
+Removed Pin From Net: NetName=NetC8_2 Pin=C8-2
+Removed Pin From Net: NetName=GND Pin=R5-2
+Change Component Footprint: Designator=C1 Old Footprint=0603 New Footprint=CAP-ACASEPOL
+Change Component Footprint: Designator=C7 Old Footprint=CAP-ACASEPOL New Footprint=CPOL-FKG - Qubeamp
+Change Component Footprint: Designator=C8 Old Footprint=CPOL-FKG - Qubeamp New Footprint=CAP-ACASEPOL
+Change Component Comment : Designator=C7 Old Comment=10U/10V New Comment=470U/35V
+Change Component Comment : Designator=C1 Old Comment=22p New Comment=10U/10V
+Change Component Comment : Designator=C8 Old Comment=470U/35V New Comment=10U/10V
+Change Component Designator: OldDesignator=C3 NewDesignator=C6
+Change Component Designator: OldDesignator=C4 NewDesignator=C5
+Change Component Designator: OldDesignator=C5 NewDesignator=C4
+Change Component Designator: OldDesignator=C6 NewDesignator=C2
+Change Component Designator: OldDesignator=R1 NewDesignator=R3
+Change Component Designator: OldDesignator=R3 NewDesignator=R7
+Change Component Designator: OldDesignator=R4 NewDesignator=R1
+Change Component Designator: OldDesignator=R6 NewDesignator=R4
+Change Component Designator: OldDesignator=R7 NewDesignator=R5
+Change Component Designator: OldDesignator=R8 NewDesignator=R6
+Added Component: Designator=C3(0603)
+Added Component: Designator=R8(0603)
+Added Pin To Net: NetName=NetC2_1 Pin=C1-1
+Added Pin To Net: NetName=NetC1_1 Pin=C3-1
+Added Pin To Net: NetName=NetC1_2 Pin=C3-2
+Added Pin To Net: NetName=NetC8_2 Pin=C7-2
+Added Pin To Net: NetName=NetC4_2 Pin=C8-1
+Added Pin To Net: NetName=GND Pin=R8-2
+Change Net Name : Old Net Name=NetC1_1 New Net Name=NetC3_1
+Change Net Name : Old Net Name=NetC1_2 New Net Name=NetC3_2
+Change Net Name : Old Net Name=NetC2_1 New Net Name=NetC1_1
+Change Net Name : Old Net Name=NetC3_1 New Net Name=NetC6_1
+Change Net Name : Old Net Name=NetC4_1 New Net Name=NetC5_1
+Change Net Name : Old Net Name=NetC4_2 New Net Name=NetC5_2
+Change Net Name : Old Net Name=NetC8_2 New Net Name=NetC7_2
+Added Pin To Net: NetName=NetC1_2 Pin=C1-2
+Added Pin To Net: NetName=NetC1_2 Pin=J1-4
+Added Pin To Net: NetName=NetC1_2 Pin=R1-1
+Added Net: Name=NetC1_2
+Added Pin To Net: NetName=NetC6_2 Pin=C6-2
+Added Pin To Net: NetName=NetC6_2 Pin=R8-1
+Added Pin To Net: NetName=NetC6_2 Pin=TB3-2
+Added Net: Name=NetC6_2
+Added Pin To Net: NetName=NetC7_1 Pin=C7-1
+Added Pin To Net: NetName=NetC7_1 Pin=R6-2
+Added Net: Name=NetC7_1
+Added Pin To Net: NetName=NetC8_2 Pin=C8-2
+Added Pin To Net: NetName=NetC8_2 Pin=C28-2
+Added Pin To Net: NetName=NetC8_2 Pin=R33-1
+Added Net: Name=NetC8_2
+Added Member To Class: ClassName=BigVU Member=Component C3 22p
+Added Member To Class: ClassName=BigVU Member=Component C10 100N/16V
+Added Member To Class: ClassName=BigVU Member=Component C19 22p
+Added Member To Class: ClassName=BigVU Member=Component C25 22p
+Added Member To Class: ClassName=BigVU Member=Component C26 22p
+Added Member To Class: ClassName=BigVU Member=Component C40 22p
+Added Member To Class: ClassName=BigVU Member=Component C41 100N/16V
+Added Member To Class: ClassName=BigVU Member=Component C50 1U/16V
+Added Member To Class: ClassName=BigVU Member=Component C53 1U/16V
+Added Member To Class: ClassName=BigVU Member=Component R7 30R
+Added Member To Class: ClassName=BigVU Member=Component R11 1K13
+Added Member To Class: ClassName=BigVU Member=Component R21 1K13
+Added Member To Class: ClassName=BigVU Member=Component R22 4K32
+Added Member To Class: ClassName=BigVU Member=Component R53 100K

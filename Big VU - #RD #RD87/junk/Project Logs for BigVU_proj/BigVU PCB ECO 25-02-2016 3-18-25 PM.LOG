@@ -1,0 +1,5 @@
+Added Component: Designator=VR1(MULTI)
+Added Pin To Net: NetName=GND Pin=VR1-ccw
+Added Pin To Net: NetName=+5V_A Pin=VR1-CW
+Added Pin To Net: NetName=NetC54_1 Pin=VR1-w
+Added Member To Class: ClassName=BigVU Member=Component VR1 5K

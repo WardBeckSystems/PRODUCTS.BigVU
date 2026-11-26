@@ -1,0 +1,13 @@
+Removed Pin From Net: NetName=GND Pin=R49-1
+Removed Pin From Net: NetName=NetR49_2 Pin=R49-2
+Removed Pin From Net: NetName=NetR50_2 Pin=R50-2
+Change Component Footprint: Designator=R50 Old Footprint=R805 New Footprint=0603
+Change Component Designator: OldDesignator=R51 NewDesignator=R49
+Change Component Designator: OldDesignator=R52 NewDesignator=R51
+Added Component: Designator=R52(0603)
+Added Pin To Net: NetName=NetR49_2 Pin=R50-2
+Added Pin To Net: NetName=GND Pin=R52-1
+Added Pin To Net: NetName=NetR50_2 Pin=R52-2
+Change Net Name : Old Net Name=NetR50_2 New Net Name=NetR51_2
+Change Net Name : Old Net Name=NetR51_1 New Net Name=NetR49_1
+Change Net Name : Old Net Name=NetR52_1 New Net Name=NetR51_1

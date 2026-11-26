@@ -1,0 +1,28 @@
+---------------------------------------------------------------------------
+NCDrill File Report For: BigVU_PNL.PcbDoc   09/03/2016  4:07:35 PM
+---------------------------------------------------------------------------
+
+Layer Pair : Top Layer to Bottom Layer
+ASCII Plated RoundHoles File : BigVU_PNL-RoundHoles-Plated.TXT
+ASCII Non-Plated RoundHoles File : BigVU_PNL-RoundHoles-NonPlated.TXT
+ASCII Plated SlotHoles File : BigVU_PNL-SlotHoles-Plated.TXT
+EIA File   : BigVU_PNL.DRL
+
+Tool         Hole Size           Hole Type     Hole Count Plated       Tool Travel
+---------------------------------------------------------------------------
+T1        13mil (0.3302mm)         Round          96               306.77 Inch (7792.05 mm)
+T2        15mil (0.381mm)          Round          282              378.25 Inch (9607.50 mm)
+T3        19.7mil (0.50038mm)      Slot           12               304.22 Inch (7727.29 mm)
+T4        21.7mil (0.55118mm)      Slot           12               303.70 Inch (7714.02 mm)
+T5        28mil (0.7112mm)         Round          96               313.03 Inch (7950.94 mm)
+T6        38mil (0.9652mm)         Round          54               328.07 Inch (8332.98 mm)
+T7        47.2mil (1.19888mm)      Round          108              321.48 Inch (8165.60 mm)
+T8        55mil (1.397mm)          Round          36               300.16 Inch (7624.16 mm)
+T9        65mil (1.651mm)          Round          12               307.54 Inch (7811.58 mm)
+T10       125mil (3.175mm)         Round          18               321.71 Inch (8171.43 mm)
+T11       66.9mil (1.69926mm)      Round          24        NPTH   320.27 Inch (8134.80 mm)
+T12       125mil (3.175mm)         Round          34        NPTH   350.66 Inch (8906.72 mm)
+---------------------------------------------------------------------------
+Totals                                            784              3855.87 Inch (97939.05 mm)
+
+Total Processing Time (hh:mm:ss) : 00:00:00

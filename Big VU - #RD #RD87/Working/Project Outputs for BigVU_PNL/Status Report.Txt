@@ -1,0 +1,25 @@
+Output: Gerber Files
+Type  : Gerber
+From  : Project [BigVU_PNL.PrjPCB]
+   Generated File[BigVU_PNL.GTL]
+   Generated File[BigVU_PNL.GBL]
+   Generated File[BigVU_PNL.GTO]
+   Generated File[BigVU_PNL.GBO]
+   Generated File[BigVU_PNL.GTP]
+   Generated File[BigVU_PNL.GBP]
+   Generated File[BigVU_PNL.GTS]
+   Generated File[BigVU_PNL.GBS]
+   Generated File[BigVU_PNL.GKO]
+   Generated File[BigVU_PNL.GM3]
+   Generated File[BigVU_PNL.GM4]
+   Generated File[BigVU_PNL.GD1]
+   Generated File[BigVU_PNL.GG1]
+   Generated File[BigVU_PNL.RUL]
+   Generated File[BigVU_PNL.EXTREP]
+   Generated File[BigVU_PNL.REP]
+
+
+Files Generated   : 16
+Documents Printed : 0
+
+Finished Output Generation At 4:16:21 PM On 3/16/2016
